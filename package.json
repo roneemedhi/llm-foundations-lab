@@ -1,6 +1,6 @@
 {
  "name": "llm-foundations-lab",
- "version": "1.2.0",
+ "version": "2.0.0",
  "private": false,
  "type": "module",
  "description": "Learn how LLMs work by playing with them",

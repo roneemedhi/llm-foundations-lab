@@ -10,7 +10,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#E7FFF3"><link rel="stylesheet" href="src/styles.css"><link rel="stylesheet" href="src/archetype.css">
 <script src="https://auth.productbyronee.me/admin-check.js" defer></script>
 </head>
-<body class="arch-bench">
+<body class="arch-bench" v2-llm-foundations-lab">
 <a class="skip-link" href="#dashboard">Skip to dashboard</a>
 <div id="offline-banner" class="offline-banner" role="status" hidden>You are offline. The dashboard keeps working with your on-device data.</div>
 <div id="app-error" class="app-error" role="alert" hidden></div>
@@ -26,6 +26,8 @@
 <span class="badge" id="admin-badge" hidden>Admin</span>
 </div></div></header>
 <main class="wrap">
+<div class="v2-banner" aria-hidden="true">LAB NOTEBOOK · EXPERIMENT 07 · TOKENS</div>
+<section class="stage" aria-label="Lab bench"><div class="stage-head"><h2>Lab bench</h2><p class="muted">Watch tokens stream, stretch the context window, inspect each concept.</p></div><div class="stage-body" id="stage-body"><p class="muted">Loading interactive stage…</p></div></section>
 <section class="hero">
 <div><p class="eyebrow">Free AI dashboard · No sign-up · On-device</p>
 <h1>Learn how LLMs work by playing with them</h1><p class="lede">AI terms are memorised, not understood. Simulate tokens, embeddings, attention, RAG and agents interactively.</p>
@@ -34,7 +36,6 @@
 <div id="chips" aria-label="Contextual AI concepts" style="margin-top:14px"></div></div>
 <div class="heroart" aria-hidden="true"><canvas id="hero-canvas"></canvas><div class="score"><span data-i18n="verdict">Verdict</span><b id="score">–</b><span id="verdict">Loading</span></div></div>
 </section>
-<section class="stage" aria-label="Lab bench"><div class="stage-head"><h2>Lab bench</h2><p class="muted">Watch tokens stream, stretch the context window, inspect each concept.</p></div><div class="stage-body" id="stage-body"><p class="muted">Loading interactive stage…</p></div></section>
 <section id="dashboard" class="grid" aria-label="Dashboard">
 <div class="card span4"><h2>Your inputs</h2><div id="fields"></div>
 <div class="actions"><button class="btn" id="sample" type="button" data-i18n="sample">Load sample</button><button class="btn" id="reset" type="button" data-i18n="reset">Reset</button></div>
