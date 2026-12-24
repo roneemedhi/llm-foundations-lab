@@ -2,8 +2,8 @@
 
 Learn how LLMs work by playing with them.
 
-## Live Production App
-https://llmlab.productbyronee.me/
+🚀 **Live Interactive Demo:** [Launch App](https://llmlab.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Who it helps
 Learners, PMs and teams. AI terms are memorised, not understood.
