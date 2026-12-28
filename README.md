@@ -1,37 +1,51 @@
 # LLM Foundations Lab
 
-Learn how LLMs work by playing with them.
+> Learn LLM foundations through interactive experiments with tokens, context, temperature and retrieval.
+
+AI terms are easy to memorise and hard to understand. This lab lets learners play with the moving parts of a large language model instead of only reading about them.
 
 🚀 **Live Interactive Demo:** [Launch App](https://llmlab.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
-## Who it helps
-Learners, PMs and teams. AI terms are memorised, not understood.
+![LLM Foundations Lab live demo home screen](docs/preview-desktop.jpg)
 
-## What it does
-- Dashboard with live inputs, score, KPI cards, chart, detail table, recommendations, saved on-device state and report export.
-- Searchable AI Concept Atlas with 710 AI terms across 12 categories, plain-English definition, why it matters, example, risk and related terms.
-- Contextual concept chips, English/Hindi/Spanish UI switcher, dark/light mode, reduced-motion support, responsive mobile-first layout.
-- Free to use, no sign-up, no payments. Premium help is enquiry-only via the portfolio below.
+## Overview
 
-## Run locally
-Open `index.html` through any static server, for example `python3 -m http.server 8000`, then visit http://localhost:8000.
+An interactive dashboard for exploring how LLMs behave, with live inputs, scores, charts and a searchable AI Concept Atlas of 710 terms across 12 categories. State is saved on-device and reports can be exported.
 
-## Engineering
-Architecture, threat model, SLOs, runbook and an honest concept-by-concept map (implemented vs platform vs not applicable) live in [ENGINEERING.md](ENGINEERING.md). Static site, no backend, no database, no secrets.
+## Who it is for
 
-## Test
-`npm test`
+Learners, product managers and teams building practical LLM understanding.
 
-## Competitors and gap
-Alternatives: AI courses, explainer videos. Gap: Interactive simulators with progress, not passive video.
+## Key Capabilities
 
-## Success metrics and kill criteria
-Activation: dashboard interaction rate. Retention: repeat visits in 30 days. Willingness-to-pay signal: premium enquiries. Kill or pivot if no repeat use or enquiries after distribution.
+- Experiment with tokens, context, temperature and retrieval through live inputs.
+- Review scores, KPI cards, charts and a detail table, with recommendations and report export.
+- Search the AI Concept Atlas for plain-English definitions, examples, risks and related terms.
+- Switch the interface between English, Hindi and Spanish, with dark and light modes and reduced-motion support.
+
+## Tech Stack
+
+Static HTML, CSS and JavaScript. No backend, no database and no runtime dependencies in `package.json`.
+
+## Quickstart
+
+```bash
+npm start
+```
+
+Then open http://localhost:8000
+
+Run the tests with:
+
+```bash
+npm test
+```
+
+## Contributing
+
+Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first, keep changes focused, and describe how you tested them. Never commit secrets, API keys or personal information.
 
 ## Licence
-MIT
 
-
-## Design, v2.0.0
-Bespoke design system: lab notebook graph paper, sticky-note experiments, token bench. Anti-slop art direction, distinct first-viewport silhouette and page architecture, purposeful motion with reduced-motion support, dark/light, English/Hindi/Spanish.
+MIT, see [LICENSE](LICENSE).
