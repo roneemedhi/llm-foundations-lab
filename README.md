@@ -9,6 +9,8 @@ AI terms are easy to memorise and hard to understand. This lab lets learners pla
 
 ![LLM Foundations Lab live demo home screen](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Overview
 
 An interactive dashboard for exploring how LLMs behave, with live inputs, scores, charts and a searchable AI Concept Atlas of 710 terms across 12 categories. State is saved on-device and reports can be exported.
