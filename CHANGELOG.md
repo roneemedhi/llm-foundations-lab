@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.0, 2026-12-31
+- External pre-paint theme.js with saved choice, else system preference, WCAG AA text in both themes, 48px controls, overlap-free layout 320 to 2560px. Hardcoded light-only surfaces now follow the theme.
+- CSP _headers kept with external scripts only, script-src 'self' plus the auth host, no unsafe-inline. Inline style attributes in the page moved to classes.
+- Temperature, context and confidence are limited to 0 to 100 and RAG chunks to 1 to 10 in this planner, anything outside is limited to that range and explained below. Scores never NaN or Infinity. No interactive 3D added, this planner is clearer flat.
+
+
 ## 2.0.0, 2026-12-22
 - Major unique redesign: bespoke first-viewport silhouette and page architecture for this app (lab notebook · experiment 07 · tokens), anti-slop art direction, purposeful motion. Core workflow, calculations, export, 710-term Atlas, engineering hardening and footer preserved.
 
